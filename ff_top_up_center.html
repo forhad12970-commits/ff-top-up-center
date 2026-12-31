@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>FF TOP UP CENTER</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;background:#0b1220;color:#f8fafc;line-height:1.6}
+    .wrap{width:min(100% - 32px,960px);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #263449;background:#101827}
+    .brand{font-size:24px;font-weight:800;letter-spacing:.5px;color:#fbbf24}
+    .hero{padding:58px 0 38px;text-align:center;background:radial-gradient(circle at top,#263a5b,#0b1220 65%)}
+    .tag{display:inline-block;padding:6px 13px;border:1px solid #52647e;border-radius:99px;color:#cbd5e1;font-size:13px}
+    h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:18px 0 12px}
+    .gold{color:#fbbf24}.sub{color:#cbd5e1;max-width:620px;margin:0 auto 24px}
+    .btn{display:inline-block;background:#16a34a;color:white;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:700}
+    section{padding:34px 0}.section-title{text-align:center;font-size:25px;margin:0 0 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+    .card{background:#152238;border:1px solid #2b3b54;border-radius:16px;padding:20px}
+    .card h3{margin:0 0 8px;color:#fbbf24}.card p{margin:0;color:#cbd5e1}
+    .order{max-width:560px;margin:auto;background:#152238;border:1px solid #2b3b54;border-radius:18px;padding:22px}
+    label{display:block;margin:12px 0 6px;color:#dbeafe}input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #475569;background:#0b1220;color:white;font-size:16px}
+    button{width:100%;margin-top:18px;border:0;cursor:pointer;font-size:16px}
+    .note{font-size:13px;color:#94a3b8;margin-top:18px;text-align:center}
+    footer{border-top:1px solid #263449;padding:22px 0;text-align:center;color:#94a3b8;font-size:13px}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">💎 FF TOP UP CENTER</div></div></header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">FREE FIRE • FREE FIRE MAX</span>
+      <h1>তোমার ডায়মন্ড টপ-আপ<br><span class="gold">সহজে অর্ডার করো</span></h1>
+      <p class="sub">প্যাকেজ ও দাম জানতে WhatsApp-এ যোগাযোগ করো। অর্ডারের আগে UID এবং প্যাকেজের তথ্য যাচাই করে নাও।</p>
+      <a class="btn" href="https://wa.me/8801792758276?text=আসসালামু%20আলাইকুম%2C%20টপ-আপের%20প্যাকেজ%20ও%20দাম%20জানতে%20চাই।" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a>
+    </div>
+  </div>
+  <section class="wrap">
+    <h2 class="section-title">আমাদের প্যাকেজ</h2>
+    <div class="grid">
+      <div class="card"><h3>💎 Diamond</h3><p>ডায়মন্ড প্যাকেজ ও দাম জানতে WhatsApp করুন।</p></div>
+      <div class="card"><h3>📅 Weekly</h3><p>Weekly প্যাকেজের বিস্তারিত জানতে যোগাযোগ করুন।</p></div>
+      <div class="card"><h3>🗓️ Monthly</h3><p>Monthly প্যাকেজের বিস্তারিত জানতে যোগাযোগ করুন।</p></div>
+    </div>
+  </section>
+  <section class="wrap">
+    <h2 class="section-title">অর্ডার মেসেজ তৈরি করো</h2>
+    <div class="order">
+      <label for="uid">তোমার Player UID</label>
+      <input id="uid" inputmode="numeric" placeholder="UID লিখো">
+      <label for="pack">প্যাকেজ</label>
+      <select id="pack"><option>Diamond</option><option>Weekly</option><option>Monthly</option></select>
+      <button class="btn" onclick="sendOrder()">WhatsApp-এ অর্ডার মেসেজ পাঠাও</button>
+      <p class="note">এই বাটনে চাপ দিলে WhatsApp-এ মেসেজ তৈরি হবে। পাঠানোর আগে সব তথ্য যাচাই করো।</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">FF TOP UP CENTER • এটি Garena-এর অফিসিয়াল ওয়েবসাইট নয়।</div></footer>
+<script>
+function sendOrder(){
+  const uid=document.getElementById('uid').value.trim();
+  const pack=document.getElementById('pack').value;
+  if(!uid){alert('অনুগ্রহ করে Player UID লিখো।');return;}
+  const msg=`আসসালামু আলাইকুম। আমি ${pack} প্যাকেজ সম্পর্কে জানতে চাই। আমার Player UID: ${uid}`;
+  window.open('https://wa.me/8801792758276?text='+encodeURIComponent(msg),'_blank','noopener');
+}
+</script>
+</body>
+</html>
